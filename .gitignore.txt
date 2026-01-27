@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+
+# Local config (contains API keys)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# APK / AAB
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
