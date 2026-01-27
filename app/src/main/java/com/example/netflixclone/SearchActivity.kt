@@ -20,7 +20,7 @@ class SearchActivity : AppCompatActivity() {
     private lateinit var etSearch: EditText
     private lateinit var rvSearch: RecyclerView
 
-    private val apiKey = "25246bcc0a719bf13b577e6665bacdbb"
+    private val apiKey = "your_api_key"
     private val movieList = mutableListOf<Movie>()
     private lateinit var adapter: PosterAdapter
 
