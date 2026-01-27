@@ -19,7 +19,7 @@ class AllActivity : AppCompatActivity() {
     private lateinit var rvAll: RecyclerView
     private lateinit var tvAllTitle: TextView
 
-    private val apiKey = "25246bcc0a719bf13b577e6665bacdbb"
+    private val apiKey = "your_api_key"
 
     private var movieList = mutableListOf<Movie>()
     private var tvList = mutableListOf<Tv>()
