@@ -26,7 +26,7 @@ class HomeActivity : AppCompatActivity() {
     private lateinit var btnSeeAllTv: Button
     private lateinit var btnSearch: ImageButton
 
-    private val apiKey = "25246bcc0a719bf13b577e6665bacdbb"
+    private val apiKey = "your_api_key"
 
     private var moviePage = 1
     private var tvPage = 1
