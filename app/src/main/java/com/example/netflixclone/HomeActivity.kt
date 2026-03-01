@@ -1,3 +1,4 @@
+//kotlin - bingo app - home page
 package com.example.netflixclone
 
 import android.content.Intent
