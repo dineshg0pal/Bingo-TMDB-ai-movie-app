@@ -1,3 +1,4 @@
+//exampleinstrumentedtest-kotlin file
 package com.example.netflixclone
 
 import androidx.test.platform.app.InstrumentationRegistry
